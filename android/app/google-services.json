@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102389647952",
+    "project_id": "crowdens-e6b99",
+    "storage_bucket": "crowdens-e6b99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102389647952:android:cf8775fa8751f115e09f55",
+        "android_client_info": {
+          "package_name": "com.example.crowdens_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4ssF1xeMmmmBms9_dOsdQwnClyhYgTi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
